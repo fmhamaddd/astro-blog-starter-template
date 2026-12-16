@@ -14,6 +14,15 @@ const { title, description, pubDate, updatedDate, heroImage, category } = Astro.
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title} | JunkLab</title>
     <meta name="description" content={description} />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RMR7QYX9BF"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-RMR7QYX9BF');
+    </script>
   </head>
   <body>
     <!-- 共通ヘッダー -->

@@ -13,6 +13,15 @@ const posts = (await getCollection('blog')).sort(
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>JunkLab | ジャンクのエモさ</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RMR7QYX9BF"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-RMR7QYX9BF');
+    </script>
   </head>
   <body>
     <!-- ヘッダー -->
