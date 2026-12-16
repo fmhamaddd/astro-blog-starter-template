@@ -17,6 +17,7 @@ heroImage: /images/OJ_DellMini9_samune.jpg
 今回の内容もCeVIO茶番劇スタイルで動画投稿していますので、
 
 もしよければ、ご視聴よろしくお願いします！
+<iframe width="560" height="315" src="https://www.youtube.com/embed/JDo511AdBjg?si=0yr26HIf-3gxwZPU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## **今回のジャンク**
 
