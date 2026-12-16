@@ -22,7 +22,7 @@ content:
         label: カテゴリー
         type: select
         options:
-          values: [ JUNK, SOFTWARE, REVIEW ]
+          values: [ JUNK, REVIEW ]
         default: JUNK
         required: true
       - name: pubDate
